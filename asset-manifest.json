@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "/static/css/main.97a61c0f.css",
+    "main.css": "/static/css/main.8d57592f.css",
     "main.js": "/static/js/main.df0f88e0.js",
     "static/js/787.749b4a44.chunk.js": "/static/js/787.749b4a44.chunk.js",
     "static/media/Masterarbeit.pdf": "/static/media/Masterarbeit.df3deb4e5479acdcd15f.pdf",
@@ -39,13 +39,13 @@
     "static/media/logo-no-background.svg": "/static/media/logo-no-background.e20c87fa58a5f7fc6e81bdb1bf0816c5.svg",
     "static/media/roboto-greek-ext-400-normal.woff2": "/static/media/roboto-greek-ext-400-normal.169619821ea93019d1bb.woff2",
     "index.html": "/index.html",
-    "static/media/backgroundGradient.svg": "/static/media/backgroundGradient.91df880311f3a6fd37f8.svg",
-    "main.97a61c0f.css.map": "/static/css/main.97a61c0f.css.map",
+    "static/media/backgroundGradient.svg": "/static/media/backgroundGradient.76fc646204d04f1f8268.svg",
+    "main.8d57592f.css.map": "/static/css/main.8d57592f.css.map",
     "main.df0f88e0.js.map": "/static/js/main.df0f88e0.js.map",
     "787.749b4a44.chunk.js.map": "/static/js/787.749b4a44.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.97a61c0f.css",
+    "static/css/main.8d57592f.css",
     "static/js/main.df0f88e0.js"
   ]
 }
