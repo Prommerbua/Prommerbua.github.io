@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.45e2e462.css",
-    "main.js": "/static/js/main.8941e9e4.js",
+    "main.css": "/static/css/main.97a61c0f.css",
+    "main.js": "/static/js/main.df0f88e0.js",
     "static/js/787.749b4a44.chunk.js": "/static/js/787.749b4a44.chunk.js",
     "static/media/Masterarbeit.pdf": "/static/media/Masterarbeit.df3deb4e5479acdcd15f.pdf",
     "static/media/gamejam.gif": "/static/media/gamejam.dd15166796a7ce64529a.gif",
@@ -23,9 +23,12 @@
     "static/media/prefactureAll.png": "/static/media/prefactureAll.6346facd2064c9898d3e.png",
     "static/media/VoronoiBanner.png": "/static/media/VoronoiBanner.c8c8235dd0fefa7bf08b.png",
     "static/media/3dVoronoi.png": "/static/media/3dVoronoi.6ec8a7e0fd8b05ddd830.png",
+    "static/media/dashboard.png": "/static/media/dashboard.0300361d482757e653d8.png",
     "static/media/3dDelaunay.png": "/static/media/3dDelaunay.b8519e1680a0450e3daf.png",
     "static/media/roboto-all-400-normal.woff": "/static/media/roboto-all-400-normal.c5d001fa922fa66a147f.woff",
     "static/media/CV.pdf": "/static/media/CV.ed8da4a471daf027f844.pdf",
+    "static/media/card.png": "/static/media/card.1fb39d859fa0b9ebff11.png",
+    "static/media/banner.png": "/static/media/banner.de7fc222f2228510a6e3.png",
     "static/media/roboto-latin-400-normal.woff2": "/static/media/roboto-latin-400-normal.b009a76ad6afe4ebd301.woff2",
     "static/media/roboto-cyrillic-ext-400-normal.woff2": "/static/media/roboto-cyrillic-ext-400-normal.804378952da8a10faae2.woff2",
     "static/media/gamejamBanner.png": "/static/media/gamejamBanner.593f8021cc7d0e3029ef.png",
@@ -36,13 +39,13 @@
     "static/media/logo-no-background.svg": "/static/media/logo-no-background.e20c87fa58a5f7fc6e81bdb1bf0816c5.svg",
     "static/media/roboto-greek-ext-400-normal.woff2": "/static/media/roboto-greek-ext-400-normal.169619821ea93019d1bb.woff2",
     "index.html": "/index.html",
-    "static/media/backgroundGradient.svg": "/static/media/backgroundGradient.76fc646204d04f1f8268.svg",
-    "main.45e2e462.css.map": "/static/css/main.45e2e462.css.map",
-    "main.8941e9e4.js.map": "/static/js/main.8941e9e4.js.map",
+    "static/media/backgroundGradient.svg": "/static/media/backgroundGradient.91df880311f3a6fd37f8.svg",
+    "main.97a61c0f.css.map": "/static/css/main.97a61c0f.css.map",
+    "main.df0f88e0.js.map": "/static/js/main.df0f88e0.js.map",
     "787.749b4a44.chunk.js.map": "/static/js/787.749b4a44.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.45e2e462.css",
-    "static/js/main.8941e9e4.js"
+    "static/css/main.97a61c0f.css",
+    "static/js/main.df0f88e0.js"
   ]
 }
